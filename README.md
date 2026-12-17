@@ -1,4 +1,4 @@
-# Chia Tiền Phòng (Duy · Tiến · Bảo · Anh)
+# Chia Tiền Phòng
 
 Web tính tiền, chia tiền mua chung và tự động bù trừ nợ cho 4 thành viên trong phòng.
 
